@@ -1,0 +1,83 @@
+.grupo-nome{
+    position: relative;
+    margin-top: 25px;
+}
+label{
+    color: green;
+    padding: 0 3px;
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    left: 1em;
+    pointer-events: none;
+    transition: .3s;
+}
+input{
+    color: green;
+    border: 2px soled green;
+    backgraound: transparent;
+    border-radius: 5px;
+    width: 300px;
+    height: 50px;
+    padding: 0 1rem;
+    outline: none;
+}
+input:focus~label,
+input:valid~label{
+    top: 0;
+    background-color: white;
+    font-size: 0.7rem;
+}
+.perfil{
+    background-color: #fff;
+    padding: 50px;/*margem interna*/
+    border: 1px solid #ddd;
+    border-radius: 15px;  /*arredondamento*/
+    text-align: center; /*alinhamento texto*/
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2); /*sombra*/
+    width: 350px;
+    margin: 175px; /*centralizar*/
+}
+.linha{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+h1{
+    font-family: monospace;
+    border-right: 4px solid;
+    white-space: nowrap;
+    width: 15ch;
+    overflow: hidden;
+    animation: animaTexto steps(15) 2s;
+    /* animation: animaMarcador 0.5s linear infinite; */
+}
+@keyframes animaMarcador{
+    50%{
+        border-right: transparent;
+    }
+}
+@keyframes animaTexto{
+    0%{
+        width: 0;
+    }
+}
+button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #348408a4;
+}
+.lf{
+    float: left;
+}
+.rf{
+    float:right;
+}
